@@ -4,7 +4,7 @@
 https://coffee.linxei.biz.id/stream/jp/a70628e25cd23b98/stream-output.m3u8?mode=hls
 #EXTINF:-1 tvg-id="nhk_g_sub" tvg-logo="https://p.sankuria.sbs/icons/icon_0.png" group-title="Tokyo | EU 01",NHK G SUB
 https://coffee.linxei.biz.id/stream/jp/3393ff3069439ef2/stream-output.m3u8?mode=hls
-#EXTINF:-1 tvg-id="NHK G 4K" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/77th_Kouhaku_logo.svg/3840px-77th_Kouhaku_logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Tokyo | EU 01",NHK G 4K
+#EXTINF:-1 tvg-id="NHK G 4K" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/77th_Kouhaku_logo.svg/3840px-77th_Kouhaku_logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Tokyo | EU 01",NHK BSP4K
 http://events.waastudios.dpdns.org:8877/ch/8ce4bab464a49bcdca406d4472610e0a/master.m3u8
 #EXTINF:-1 tvg-id="bs01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/NHK_BSP4K_2023_logo.svg/1920px-NHK_BSP4K_2023_logo.svg.png" group-title="Tokyo | EU 01",NHK BSP4K
 https://ri.charandom.blog/pxx.php?shk_cid=bs01
