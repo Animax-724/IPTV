@@ -13,13 +13,7 @@ https://ri.charandom.blog/pxx.php?shk_cid=bs01
 http://events.waastudios.dpdns.org:8877/ch/8ce4bab464a49bcdca406d4472610e0a/master.m3u8
 
 #EXTINF:-1 tvg-id="gd04" tvg-logo="https://p.sankuria.sbs/icons/icon_3.png" group-title="Tokyo | EU 01",TBS
-https://0i4neux01.charandom.blog/stream/jp/tbs/stream-output.m3u8?ac_tk=Stop
-
-#EXTINF:-1 tvg-id="gd04" tvg-logo="https://p.sankuria.sbs/icons/icon_3.png" group-title="Tokyo | EU 01",TBS
 https://coffee.linxei.biz.id/stream/jp/cbd8a2d55de4efd7/stream-output.m3u8?mode=hls
-
-#EXTINF:-1 tvg-id="gd06" tvg-logo="https://p.sankuria.sbs/icons/icon_5.png" group-title="Tokyo | EU 01",TV Asahi
-https://0i4neux01.charandom.blog/stream/jp/tv_asahi/stream-output.m3u8?ac_tk=Stop
 
 #EXTINF:-1 tvg-id="gd06" tvg-logo="https://p.sankuria.sbs/icons/icon_5.png" group-title="Tokyo | EU 01",TV Asahi
 https://coffee.linxei.biz.id/stream/jp/f5dee6dce9d625ae/stream-output.m3u8?mode=hls
